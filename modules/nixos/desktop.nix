@@ -1,3 +1,4 @@
+{ pkgs, ... }:
 {
   services = {
     displayManager.plasma-login-manager.enable = true;
@@ -22,4 +23,10 @@
 
   # Printing
   services.printing.enable = true;
+
+  # Fonts
+  fonts.packages = with pkgs; [
+    jetbrains-mono
+    meslo-lg
+  ]
 }

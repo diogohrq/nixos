@@ -2,7 +2,7 @@
   # Nix settings
   nix.settings = {
     experimental-features = [ "nix-command" "flakes" ];
-    auto-optimize-store = true;
+    auto-optimise-store = true;
   };
 
   # Garbage collector

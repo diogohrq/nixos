@@ -6,5 +6,6 @@
     ./network.nix
     ./users.nix
     ./desktop.nix 
+    ./packages.nix
   ];  
 }
