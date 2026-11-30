@@ -1,9 +1,15 @@
 { pkgs, ... }:
 {
-  services = {
-    displayManager.plasma-login-manager.enable = true;
-    desktopManager.plasma6.enable = true;
-  };
+  # Enabling Plasma and Login Manager
+  services.displayManager.plasma-login-manager.enable = true;
+  services.desktopManager.plasma6.enable = true;
+
+  environment.plasma6.excludePackages = with pkgs.kdePackages; [
+    plasma-browser-integration
+    khelpcenter
+    konsole
+    aurorae
+  ];
 
   # Sound
   services.pulseaudio.enable = false;
@@ -28,5 +34,5 @@
   fonts.packages = with pkgs; [
     jetbrains-mono
     meslo-lg
-  ]
+  ];
 }

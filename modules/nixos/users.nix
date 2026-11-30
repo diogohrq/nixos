@@ -1,9 +1,9 @@
-{ pkgs, ... }:
+{ pkgs, username, ... }:
 {
   # Defines a user account
-  users.users.diogo = {
+  users.users.${username}  = {
     isNormalUser = true;
-    description = "diogo";
+    description = username;
     extraGroups = [ "networkmanager" "wheel" ];
     packages = with pkgs; [];
   };

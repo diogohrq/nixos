@@ -10,11 +10,12 @@
     };
   };
 
-  outputs = { self, nixpkgs, ... }@inputs: {
-    # use "nixos", or your hostname as the name of the configuration
-    # it's a better practice than "default" shown in the video
+  outputs = { self, nixpkgs, ... }@inputs: 
+  let
+    username = "diogo";
+  in {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
-      specialArgs = {inherit inputs;};
+      specialArgs = {inherit inputs username; };
       modules = [
         ./hosts/nixos/configuration.nix
         inputs.home-manager.nixosModules.default
