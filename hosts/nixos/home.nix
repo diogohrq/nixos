@@ -9,6 +9,8 @@
 
   home.stateVersion = "26.05"; # Don't change
 
+  home.enableNixpkgsReleaseCheck = false;
+
   home.packages = [
   ];
 

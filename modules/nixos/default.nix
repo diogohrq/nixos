@@ -6,6 +6,7 @@
     ./network.nix
     ./users.nix
     ./desktop.nix 
+    ./nvidia.nix
     ./packages.nix
   ];  
 }
